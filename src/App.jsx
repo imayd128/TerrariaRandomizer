@@ -268,7 +268,7 @@ function App() {
               className="secondary-button"
               onClick={handleGenerateAll}
             >
-              Generate Entire Game
+              Generate Complete Loadout
             </button>
           </div>
         </div>
