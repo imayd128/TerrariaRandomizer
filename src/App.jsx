@@ -26,7 +26,7 @@ const TIER_COLORS = {
 };
 
 function getSpritePath(item) {
-  return `/Sprites/Item_${item.id}.png`;
+  return `${import.meta.env.BASE_URL}Sprites/Item_${item.id}.png`;
 }
 
 function App() {
