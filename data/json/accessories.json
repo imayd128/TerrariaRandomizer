@@ -1,0 +1,1272 @@
+[
+    {
+        "id": 49,
+        "name": "Band of Regeneration",
+        "tier": 1
+    },
+    {
+        "id": 53,
+        "name": "Cloud in a Bottle",
+        "tier": 1
+    },
+    {
+        "id": 54,
+        "name": "Hermes Boots",
+        "tier": 1
+    },
+    {
+        "id": 111,
+        "name": "Band of Starpower",
+        "tier": 1
+    },
+    {
+        "id": 128,
+        "name": "Rocket Boots",
+        "tier": 2
+    },
+    {
+        "id": 156,
+        "name": "Cobalt Shield",
+        "tier": 3
+    },
+    {
+        "id": 158,
+        "name": "Lucky Horseshoe",
+        "tier": 1
+    },
+    {
+        "id": 159,
+        "name": "Shiny Red Balloon",
+        "tier": 1
+    },
+    {
+        "id": 187,
+        "name": "Flipper",
+        "tier": 1
+    },
+    {
+        "id": 193,
+        "name": "Obsidian Skull",
+        "tier": 1
+    },
+    {
+        "id": 211,
+        "name": "Feral Claws",
+        "tier": 1
+    },
+    {
+        "id": 212,
+        "name": "Anklet of the Wind",
+        "tier": 1
+    },
+    {
+        "id": 216,
+        "name": "Shackle",
+        "tier": 1
+    },
+    {
+        "id": 223,
+        "name": "Nature's Gift",
+        "tier": 1
+    },
+    {
+        "id": 285,
+        "name": "Aglet",
+        "tier": 1
+    },
+    {
+        "id": 394,
+        "name": "Diving Gear",
+        "tier": 2
+    },
+    {
+        "id": 396,
+        "name": "Obsidian Horseshoe",
+        "tier": 2
+    },
+    {
+        "id": 397,
+        "name": "Obsidian Shield",
+        "tier": 2
+    },
+    {
+        "id": 399,
+        "name": "Cloud in a Balloon",
+        "tier": 2
+    },
+    {
+        "id": 405,
+        "name": "Spectre Boots",
+        "tier": 2
+    },
+    {
+        "id": 407,
+        "name": "Toolbelt",
+        "tier": 1
+    },
+    {
+        "id": 485,
+        "name": "Moon Charm",
+        "tier": 4
+    },
+    {
+        "id": 489,
+        "name": "Sorcerer Emblem",
+        "tier": 4
+    },
+    {
+        "id": 490,
+        "name": "Warrior Emblem",
+        "tier": 4
+    },
+    {
+        "id": 491,
+        "name": "Ranger Emblem",
+        "tier": 4
+    },
+    {
+        "id": 492,
+        "name": "Demon Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 493,
+        "name": "Angel Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 497,
+        "name": "Neptune's Shell",
+        "tier": 4
+    },
+    {
+        "id": 532,
+        "name": "Star Cloak",
+        "tier": 4
+    },
+    {
+        "id": 535,
+        "name": "Philosopher's Stone",
+        "tier": 4
+    },
+    {
+        "id": 536,
+        "name": "Titan Glove",
+        "tier": 4
+    },
+    {
+        "id": 554,
+        "name": "Cross Necklace",
+        "tier": 4
+    },
+    {
+        "id": 555,
+        "name": "Mana Flower",
+        "tier": 4
+    },
+    {
+        "id": 665,
+        "name": "Red's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 748,
+        "name": "Jetpack",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 749,
+        "name": "Butterfly Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 761,
+        "name": "Fairy Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 785,
+        "name": "Harpy Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 786,
+        "name": "Bone Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 821,
+        "name": "Flame Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 822,
+        "name": "Frozen Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 823,
+        "name": "Spectre Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 857,
+        "name": "Sandstorm in a Bottle",
+        "tier": 1
+    },
+    {
+        "id": 860,
+        "name": "Charm of Myths",
+        "tier": 4
+    },
+    {
+        "id": 861,
+        "name": "Moon Shell",
+        "tier": 4
+    },
+    {
+        "id": 862,
+        "name": "Star Veil",
+        "tier": 4
+    },
+    {
+        "id": 863,
+        "name": "Water Walking Boots",
+        "tier": 1
+    },
+    {
+        "id": 885,
+        "name": "Adhesive Bandage",
+        "tier": 4
+    },
+    {
+        "id": 886,
+        "name": "Armor Polish",
+        "tier": 4
+    },
+    {
+        "id": 887,
+        "name": "Bezoar",
+        "tier": 1
+    },
+    {
+        "id": 888,
+        "name": "Blindfold",
+        "tier": 4
+    },
+    {
+        "id": 889,
+        "name": "Fast Clock",
+        "tier": 4
+    },
+    {
+        "id": 890,
+        "name": "Megaphone",
+        "tier": 4
+    },
+    {
+        "id": 891,
+        "name": "Nazar",
+        "tier": 3
+    },
+    {
+        "id": 892,
+        "name": "Vitamins",
+        "tier": 4
+    },
+    {
+        "id": 893,
+        "name": "Trifold Map",
+        "tier": 4
+    },
+    {
+        "id": 897,
+        "name": "Power Glove",
+        "tier": 4
+    },
+    {
+        "id": 898,
+        "name": "Lightning Boots",
+        "tier": 2
+    },
+    {
+        "id": 899,
+        "name": "Sun Stone",
+        "tier": 6
+    },
+    {
+        "id": 900,
+        "name": "Moon Stone",
+        "tier": 5
+    },
+    {
+        "id": 901,
+        "name": "Armor Bracing",
+        "tier": 4
+    },
+    {
+        "id": 902,
+        "name": "Medicated Bandage",
+        "tier": 4
+    },
+    {
+        "id": 903,
+        "name": "The Plan",
+        "tier": 4
+    },
+    {
+        "id": 904,
+        "name": "Countercurse Mantra",
+        "tier": 4
+    },
+    {
+        "id": 906,
+        "name": "Lava Charm",
+        "tier": 1
+    },
+    {
+        "id": 907,
+        "name": "Obsidian Water Walking Boots",
+        "tier": 2
+    },
+    {
+        "id": 908,
+        "name": "Lava Waders",
+        "tier": 2
+    },
+    {
+        "id": 934,
+        "name": "Flying Carpet",
+        "tier": 1
+    },
+    {
+        "id": 935,
+        "name": "Avenger Emblem",
+        "tier": 5
+    },
+    {
+        "id": 936,
+        "name": "Mechanical Glove",
+        "tier": 5
+    },
+    {
+        "id": 938,
+        "name": "Paladin's Shield",
+        "tier": 6
+    },
+    {
+        "id": 948,
+        "name": "Steampunk Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 950,
+        "name": "Ice Skates",
+        "tier": 1
+    },
+    {
+        "id": 953,
+        "name": "Climbing Claws",
+        "tier": 1
+    },
+    {
+        "id": 963,
+        "name": "Black Belt",
+        "tier": 6
+    },
+    {
+        "id": 975,
+        "name": "Shoe Spikes",
+        "tier": 1
+    },
+    {
+        "id": 976,
+        "name": "Tiger Climbing Gear",
+        "tier": 2
+    },
+    {
+        "id": 977,
+        "name": "Tabi",
+        "tier": 6
+    },
+    {
+        "id": 982,
+        "name": "Mana Regeneration Band",
+        "tier": 2
+    },
+    {
+        "id": 983,
+        "name": "Sandstorm in a Balloon",
+        "tier": 2
+    },
+    {
+        "id": 984,
+        "name": "Master Ninja Gear",
+        "tier": 6
+    },
+    {
+        "id": 987,
+        "name": "Blizzard in a Bottle",
+        "tier": 2
+    },
+    {
+        "id": 1132,
+        "name": "Honey Comb",
+        "tier": 2
+    },
+    {
+        "id": 1158,
+        "name": "Pygmy Necklace",
+        "tier": 2
+    },
+    {
+        "id": 1162,
+        "name": "Leaf Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1163,
+        "name": "Blizzard in a Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1164,
+        "name": "Bundle of Balloons",
+        "tier": 2
+    },
+    {
+        "id": 1165,
+        "name": "Bat Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1167,
+        "name": "Hercules Beetle",
+        "tier": 6
+    },
+    {
+        "id": 1247,
+        "name": "Bee Cloak",
+        "tier": 4
+    },
+    {
+        "id": 1248,
+        "name": "Eye of the Golem",
+        "tier": 6
+    },
+    {
+        "id": 1249,
+        "name": "Honey Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1250,
+        "name": "Blue Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1251,
+        "name": "White Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1252,
+        "name": "Yellow Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1253,
+        "name": "Frozen Turtle Shell",
+        "tier": 4
+    },
+    {
+        "id": 1290,
+        "name": "Panic Necklace",
+        "tier": 1
+    },
+    {
+        "id": 1300,
+        "name": "Rifle Scope",
+        "tier": 6
+    },
+    {
+        "id": 1301,
+        "name": "Destroyer Emblem",
+        "tier": 6
+    },
+    {
+        "id": 1303,
+        "name": "Jellyfish Necklace",
+        "tier": 1
+    },
+    {
+        "id": 1321,
+        "name": "Magic Quiver",
+        "tier": 4
+    },
+    {
+        "id": 1322,
+        "name": "Magma Stone",
+        "tier": 1
+    },
+    {
+        "id": 1323,
+        "name": "Obsidian Rose",
+        "tier": 1
+    },
+    {
+        "id": 1343,
+        "name": "Fire Gauntlet",
+        "tier": 5
+    },
+    {
+        "id": 1515,
+        "name": "Bee Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1578,
+        "name": "Sweetheart Necklace",
+        "tier": 2
+    },
+    {
+        "id": 1579,
+        "name": "Flurry Boots",
+        "tier": 1
+    },
+    {
+        "id": 1583,
+        "name": "D-Town's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1584,
+        "name": "Will's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1585,
+        "name": "Crowno's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1586,
+        "name": "Cenx's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1595,
+        "name": "Magic Cuffs",
+        "tier": 2
+    },
+    {
+        "id": 1612,
+        "name": "Ankh Charm",
+        "tier": 4
+    },
+    {
+        "id": 1613,
+        "name": "Ankh Shield",
+        "tier": 4
+    },
+    {
+        "id": 1797,
+        "name": "Tattered Fairy Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1830,
+        "name": "Spooky Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1845,
+        "name": "Necromantic Scroll",
+        "tier": 6
+    },
+    {
+        "id": 1858,
+        "name": "Sniper Scope",
+        "tier": 6
+    },
+    {
+        "id": 1860,
+        "name": "Jellyfish Diving Gear",
+        "tier": 2
+    },
+    {
+        "id": 1861,
+        "name": "Arctic Diving Gear",
+        "tier": 2
+    },
+    {
+        "id": 1862,
+        "name": "Frostspark Boots",
+        "tier": 2
+    },
+    {
+        "id": 1863,
+        "name": "Fart in a Balloon",
+        "tier": 2
+    },
+    {
+        "id": 1864,
+        "name": "Papyrus Scarab",
+        "tier": 6
+    },
+    {
+        "id": 1865,
+        "name": "Celestial Stone",
+        "tier": 6
+    },
+    {
+        "id": 1866,
+        "name": "Hoverboard",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1871,
+        "name": "Festive Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 1921,
+        "name": "Hand Warmer",
+        "tier": 1
+    },
+    {
+        "id": 2219,
+        "name": "Celestial Magnet",
+        "tier": 1
+    },
+    {
+        "id": 2220,
+        "name": "Celestial Emblem",
+        "tier": 5
+    },
+    {
+        "id": 2221,
+        "name": "Celestial Cuffs",
+        "tier": 2
+    },
+    {
+        "id": 2280,
+        "name": "Beetle Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 2423,
+        "name": "Frog Leg",
+        "tier": 1
+    },
+    {
+        "id": 2494,
+        "name": "Fin Wings",
+        "tier": 4,
+        "subtype": "Wings"
+    },
+    {
+        "id": 2609,
+        "name": "Fishron Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 2770,
+        "name": "Mothron Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 2998,
+        "name": "Summoner Emblem",
+        "tier": 4
+    },
+    {
+        "id": 3015,
+        "name": "Putrid Scent",
+        "tier": 4
+    },
+    {
+        "id": 3016,
+        "name": "Flesh Knuckles",
+        "tier": 4
+    },
+    {
+        "id": 3068,
+        "name": "Guide to Plant Fiber Cordage",
+        "tier": 1
+    },
+    {
+        "id": 3084,
+        "name": "Radar",
+        "tier": 1
+    },
+    {
+        "id": 3090,
+        "name": "Royal Gel",
+        "tier": 2
+    },
+    {
+        "id": 3097,
+        "name": "Shield of Cthulhu",
+        "tier": 2
+    },
+    {
+        "id": 3110,
+        "name": "Celestial Shell",
+        "tier": 6
+    },
+    {
+        "id": 3200,
+        "name": "Sailfish Boots",
+        "tier": 1
+    },
+    {
+        "id": 3201,
+        "name": "Tsunami in a Bottle",
+        "tier": 1
+    },
+    {
+        "id": 3212,
+        "name": "Shark Tooth Necklace",
+        "tier": 1
+    },
+    {
+        "id": 3223,
+        "name": "Brain of Confusion",
+        "tier": 2
+    },
+    {
+        "id": 3224,
+        "name": "Worm Scarf",
+        "tier": 2
+    },
+    {
+        "id": 3225,
+        "name": "Balloon Pufferfish",
+        "tier": 1
+    },
+    {
+        "id": 3228,
+        "name": "Lazure's Barrier Platform",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3241,
+        "name": "Sharkron Balloon",
+        "tier": 2
+    },
+    {
+        "id": 3245,
+        "name": "Bone Glove",
+        "tier": 3
+    },
+    {
+        "id": 3250,
+        "name": "Green Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 3251,
+        "name": "Amber Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 3252,
+        "name": "Pink Horseshoe Balloon",
+        "tier": 2
+    },
+    {
+        "id": 3293,
+        "name": "Red String",
+        "tier": 2
+    },
+    {
+        "id": 3309,
+        "name": "Black Counterweight",
+        "tier": 2
+    },
+    {
+        "id": 3333,
+        "name": "Hive Pack",
+        "tier": 2
+    },
+    {
+        "id": 3334,
+        "name": "Yoyo Glove",
+        "tier": 4
+    },
+    {
+        "id": 3336,
+        "name": "Spore Sac",
+        "tier": 6
+    },
+    {
+        "id": 3337,
+        "name": "Shiny Stone",
+        "tier": 6
+    },
+    {
+        "id": 3366,
+        "name": "Yoyo Bag",
+        "tier": 4
+    },
+    {
+        "id": 3580,
+        "name": "Yoraiz0r's Spell",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3582,
+        "name": "Jim's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3588,
+        "name": "Skiphs' Paws",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3592,
+        "name": "Loki's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3781,
+        "name": "Pocket Mirror",
+        "tier": 4
+    },
+    {
+        "id": 3809,
+        "name": "Apprentice's Scarf",
+        "tier": 2
+    },
+    {
+        "id": 3810,
+        "name": "Squire's Shield",
+        "tier": 2
+    },
+    {
+        "id": 3811,
+        "name": "Huntress's Buckler",
+        "tier": 5
+    },
+    {
+        "id": 3812,
+        "name": "Monk's Belt",
+        "tier": 5
+    },
+    {
+        "id": 3883,
+        "name": "Betsy's Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3924,
+        "name": "Arkhalis' Lightwings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3928,
+        "name": "Leinfors' Prehensile Cloak",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 3990,
+        "name": "Amphibian Boots",
+        "tier": 2
+    },
+    {
+        "id": 3991,
+        "name": "Arcane Flower",
+        "tier": 4
+    },
+    {
+        "id": 3992,
+        "name": "Berserker's Glove",
+        "tier": 4
+    },
+    {
+        "id": 3993,
+        "name": "Fairy Boots",
+        "tier": 2
+    },
+    {
+        "id": 3994,
+        "name": "Frog Flipper",
+        "tier": 2
+    },
+    {
+        "id": 3995,
+        "name": "Frog Gear",
+        "tier": 2
+    },
+    {
+        "id": 3996,
+        "name": "Frog Webbing",
+        "tier": 2
+    },
+    {
+        "id": 3997,
+        "name": "Frozen Shield",
+        "tier": 6
+    },
+    {
+        "id": 3998,
+        "name": "Hero Shield",
+        "tier": 6
+    },
+    {
+        "id": 3999,
+        "name": "Magma Skull",
+        "tier": 2
+    },
+    {
+        "id": 4000,
+        "name": "Magnet Flower",
+        "tier": 2
+    },
+    {
+        "id": 4001,
+        "name": "Mana Cloak",
+        "tier": 4
+    },
+    {
+        "id": 4002,
+        "name": "Molten Quiver",
+        "tier": 4
+    },
+    {
+        "id": 4003,
+        "name": "Molten Skull Rose",
+        "tier": 2
+    },
+    {
+        "id": 4004,
+        "name": "Obsidian Skull Rose",
+        "tier": 2
+    },
+    {
+        "id": 4005,
+        "name": "Recon Scope",
+        "tier": 6
+    },
+    {
+        "id": 4006,
+        "name": "Stalker's Quiver",
+        "tier": 4
+    },
+    {
+        "id": 4007,
+        "name": "Stinger Necklace",
+        "tier": 2
+    },
+    {
+        "id": 4038,
+        "name": "Molten Charm",
+        "tier": 2
+    },
+    {
+        "id": 4055,
+        "name": "Dunerider Boots",
+        "tier": 1
+    },
+    {
+        "id": 4341,
+        "name": "Step Stool",
+        "tier": 1
+    },
+    {
+        "id": 4404,
+        "name": "Inner Tube",
+        "tier": 1
+    },
+    {
+        "id": 4730,
+        "name": "Ghostar's Infinity Eight",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 4750,
+        "name": "FoodBarbarian's Tattered Dragon Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 4754,
+        "name": "Grox The Great's Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 4823,
+        "name": "Empress Wings",
+        "tier": 6,
+        "subtype": "Wings"
+    },
+    {
+        "id": 4874,
+        "name": "Hellfire Treads",
+        "tier": 2
+    },
+    {
+        "id": 4978,
+        "name": "Fledgling Wings",
+        "tier": 1,
+        "subtype": "Wings"
+    },
+    {
+        "id": 4987,
+        "name": "Volatile Gelatin",
+        "tier": 4
+    },
+    {
+        "id": 4989,
+        "name": "Soaring Insignia",
+        "tier": 6
+    },
+    {
+        "id": 5000,
+        "name": "Terraspark Boots",
+        "tier": 3
+    },
+    {
+        "id": 5010,
+        "name": "Treasure Magnet",
+        "tier": 3
+    },
+    {
+        "id": 5100,
+        "name": "Bone Helm",
+        "tier": 2
+    },
+    {
+        "id": 5107,
+        "name": "Magiluminescence",
+        "tier": 1
+    },
+    {
+        "id": 5331,
+        "name": "Bundle of Horseshoe Balloons",
+        "tier": 3
+    },
+    {
+        "id": 5354,
+        "name": "Reflective Shades",
+        "tier": 4
+    },
+    {
+        "id": 5465,
+        "name": "Ram Rune",
+        "tier": 3
+    },
+    {
+        "id": 5540,
+        "name": "Magic String",
+        "tier": 5
+    },
+    {
+        "id": 5541,
+        "name": "Magic Yoyo Bag",
+        "tier": 5
+    },
+    {
+        "id": 5547,
+        "name": "Strung Counterweight",
+        "tier": 2
+    },
+    {
+        "id": 5586,
+        "name": "Chicken Bones' Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 5627,
+        "name": "Chippy's Cloak",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 5659,
+        "name": "Heroicis' Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 5686,
+        "name": "Kazzymodus' Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 6140,
+        "name": "Luna's Runic Pixie Wings",
+        "tier": 5,
+        "subtype": "Wings"
+    },
+    {
+        "id": 6156,
+        "name": "Silver Bracer",
+        "tier": 3
+    },
+    {
+        "id": 6157,
+        "name": "Snake Band",
+        "tier": 4
+    },
+    {
+        "id": 6158,
+        "name": "Mobius Strip",
+        "tier": 6
+    },
+    {
+        "id": 6159,
+        "name": "Wicked Armlet",
+        "tier": 4
+    },
+    {
+        "id": 6162,
+        "name": "Ouroboros Ring",
+        "tier": 6
+    },
+    {
+        "id": 6163,
+        "name": "Twilight Grasp",
+        "tier": 4
+    },
+    {
+        "id": 6165,
+        "name": "Poison Barb",
+        "tier": 1
+    },
+    {
+        "id": 6166,
+        "name": "Harpy Charm",
+        "tier": 1
+    },
+    {
+        "id": 6167,
+        "name": "Snapping Stone",
+        "tier": 1
+    },
+    {
+        "id": 6168,
+        "name": "Chaos Cylinder",
+        "tier": 4
+    },
+    {
+        "id": 6172,
+        "name": "Heavy Sling",
+        "tier": 4
+    },
+    {
+        "id": 6175,
+        "name": "Scout's Sling",
+        "tier": 4
+    },
+    {
+        "id": 6176,
+        "name": "Templar's Sling",
+        "tier": 6
+    },
+    {
+        "id": 6177,
+        "name": "Royal Guard's Harness",
+        "tier": 4
+    },
+    {
+        "id": 6178,
+        "name": "Pyroclastic Stone",
+        "tier": 2
+    },
+    {
+        "id": 6179,
+        "name": "Armlet Of Ruin",
+        "tier": 4
+    },
+    {
+        "id": 6180,
+        "name": "Seraph Necklace",
+        "tier": 4
+    },
+    {
+        "id": 6181,
+        "name": "Phoenix Quiver",
+        "tier": 4
+    },
+    {
+        "id": 6182,
+        "name": "Wicked Claws",
+        "tier": 4
+    },
+    {
+        "id": 6183,
+        "name": "Silver Shield",
+        "tier": 3
+    },
+    {
+        "id": 6184,
+        "name": "Sweet Barb",
+        "tier": 2
+    },
+    {
+        "id": 6185,
+        "name": "Catalyst Band",
+        "tier": 4
+    },
+    {
+        "id": 6186,
+        "name": "Druidic Serpent Cloak",
+        "tier": 4
+    },
+    {
+        "id": 6187,
+        "name": "Crossed Heart Necklace",
+        "tier": 4
+    },
+    {
+        "id": 6188,
+        "name": "Restoration Shield",
+        "tier": 4
+    },
+    {
+        "id": 6189,
+        "name": "Mystic Arts Sash",
+        "tier": 6
+    }
+]

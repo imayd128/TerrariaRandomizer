@@ -1,0 +1,417 @@
+[
+    {
+        "id": 84,
+        "name": "Grappling Hook",
+        "tier": 1
+    },
+    {
+        "id": 185,
+        "name": "Ivy Whip",
+        "tier": 1
+    },
+    {
+        "id": 437,
+        "name": "Dual Hook",
+        "tier": 4
+    },
+    {
+        "id": 939,
+        "name": "Web Slinger",
+        "tier": 1
+    },
+    {
+        "id": 1236,
+        "name": "Amethyst Hook",
+        "tier": 1
+    },
+    {
+        "id": 1237,
+        "name": "Topaz Hook",
+        "tier": 1
+    },
+    {
+        "id": 1238,
+        "name": "Sapphire Hook",
+        "tier": 1
+    },
+    {
+        "id": 1239,
+        "name": "Emerald Hook",
+        "tier": 1
+    },
+    {
+        "id": 1240,
+        "name": "Ruby Hook",
+        "tier": 1
+    },
+    {
+        "id": 1241,
+        "name": "Diamond Hook",
+        "tier": 1
+    },
+    {
+        "id": 1273,
+        "name": "Skeletron Hand",
+        "tier": 3
+    },
+    {
+        "id": 1800,
+        "name": "Bat Hook",
+        "tier": 6
+    },
+    {
+        "id": 1829,
+        "name": "Spooky Hook",
+        "tier": 6
+    },
+    {
+        "id": 1914,
+        "name": "Reindeer Bells",
+        "tier": 6
+    },
+    {
+        "id": 1915,
+        "name": "Candy Cane Hook",
+        "tier": 1
+    },
+    {
+        "id": 1916,
+        "name": "Christmas Hook",
+        "tier": 6
+    },
+    {
+        "id": 2343,
+        "name": "Minecart",
+        "tier": 1
+    },
+    {
+        "id": 2360,
+        "name": "Fish Hook",
+        "tier": 1
+    },
+    {
+        "id": 2428,
+        "name": "Fuzzy Carrot",
+        "tier": 1
+    },
+    {
+        "id": 2429,
+        "name": "Scaly Truffle",
+        "tier": 4
+    },
+    {
+        "id": 2430,
+        "name": "Slimy Saddle",
+        "tier": 2
+    },
+    {
+        "id": 2491,
+        "name": "Hardy Saddle",
+        "tier": 1
+    },
+    {
+        "id": 2502,
+        "name": "Honeyed Goggles",
+        "tier": 2
+    },
+    {
+        "id": 2585,
+        "name": "Slime Hook",
+        "tier": 2
+    },
+    {
+        "id": 2769,
+        "name": "Cosmic Car Key",
+        "tier": 6
+    },
+    {
+        "id": 2771,
+        "name": "Brain Scrambler",
+        "tier": 6
+    },
+    {
+        "id": 2800,
+        "name": "Anti-Gravity Hook",
+        "tier": 6
+    },
+    {
+        "id": 3020,
+        "name": "Tendon Hook",
+        "tier": 4
+    },
+    {
+        "id": 3021,
+        "name": "Thorn Hook",
+        "tier": 6
+    },
+    {
+        "id": 3022,
+        "name": "Illuminant Hook",
+        "tier": 4
+    },
+    {
+        "id": 3023,
+        "name": "Worm Hook",
+        "tier": 4
+    },
+    {
+        "id": 3260,
+        "name": "Blessed Apple",
+        "tier": 4
+    },
+    {
+        "id": 3353,
+        "name": "Mechanical Cart",
+        "tier": 5
+    },
+    {
+        "id": 3367,
+        "name": "Shrimpy Truffle",
+        "tier": 5
+    },
+    {
+        "id": 3623,
+        "name": "Static Hook",
+        "tier": 5
+    },
+    {
+        "id": 3771,
+        "name": "Ancient Horn",
+        "tier": 4
+    },
+    {
+        "id": 4066,
+        "name": "Desert Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4067,
+        "name": "Minecarp",
+        "tier": 1
+    },
+    {
+        "id": 4257,
+        "name": "Amber Hook",
+        "tier": 1
+    },
+    {
+        "id": 4264,
+        "name": "Golf Cart Keys",
+        "tier": 3
+    },
+    {
+        "id": 4426,
+        "name": "Bee Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4427,
+        "name": "Ladybug Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4428,
+        "name": "Pigron Minecart",
+        "tier": 4
+    },
+    {
+        "id": 4429,
+        "name": "Sunflower Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4443,
+        "name": "Demonic Hellcart",
+        "tier": 3
+    },
+    {
+        "id": 4444,
+        "name": "Witch's Broom",
+        "tier": 6
+    },
+    {
+        "id": 4450,
+        "name": "Shroom Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4451,
+        "name": "Amethyst Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4452,
+        "name": "Topaz Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4453,
+        "name": "Sapphire Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4454,
+        "name": "Emerald Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4455,
+        "name": "Ruby Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4456,
+        "name": "Diamond Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4467,
+        "name": "Amber Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4468,
+        "name": "Beetle Minecart",
+        "tier": 6
+    },
+    {
+        "id": 4470,
+        "name": "Party Wagon",
+        "tier": 2
+    },
+    {
+        "id": 4471,
+        "name": "The Dutchman",
+        "tier": 4
+    },
+    {
+        "id": 4472,
+        "name": "Steampunk Minecart",
+        "tier": 5
+    },
+    {
+        "id": 4716,
+        "name": "Mollusk Whistle",
+        "tier": 2
+    },
+    {
+        "id": 4745,
+        "name": "Coffin Minecart",
+        "tier": 1
+    },
+    {
+        "id": 4759,
+        "name": "Squirrel Hook",
+        "tier": 1
+    },
+    {
+        "id": 4763,
+        "name": "Digging Molecart",
+        "tier": 1
+    },
+    {
+        "id": 4785,
+        "name": "Dusty Rawhide Saddle",
+        "tier": 1
+    },
+    {
+        "id": 4786,
+        "name": "Royal Gilded Saddle",
+        "tier": 1
+    },
+    {
+        "id": 4787,
+        "name": "Black Studded Saddle",
+        "tier": 1
+    },
+    {
+        "id": 4791,
+        "name": "Pogo Stick",
+        "tier": 1
+    },
+    {
+        "id": 4792,
+        "name": "The Black Spot",
+        "tier": 4
+    },
+    {
+        "id": 4793,
+        "name": "Hexxed Branch",
+        "tier": 6
+    },
+    {
+        "id": 4794,
+        "name": "Toy Tank",
+        "tier": 6
+    },
+    {
+        "id": 4795,
+        "name": "Goat Skull",
+        "tier": 4
+    },
+    {
+        "id": 4796,
+        "name": "Dark Mage's Tome",
+        "tier": 2
+    },
+    {
+        "id": 4828,
+        "name": "Superheated Blood",
+        "tier": 3
+    },
+    {
+        "id": 4980,
+        "name": "Hook of Dissonance",
+        "tier": 4
+    },
+    {
+        "id": 4981,
+        "name": "Gelatinous Pillion",
+        "tier": 4
+    },
+    {
+        "id": 5125,
+        "name": "Fart Kart",
+        "tier": 1
+    },
+    {
+        "id": 5130,
+        "name": "Lilith's Necklace",
+        "tier": 4
+    },
+    {
+        "id": 5510,
+        "name": "Slasher's Mysterious Skull",
+        "tier": 1
+    },
+    {
+        "id": 5525,
+        "name": "Cursed Piper Flute",
+        "tier": 1
+    },
+    {
+        "id": 5597,
+        "name": "Amulet of the Night",
+        "tier": 5
+    },
+    {
+        "id": 5600,
+        "name": "Blue Roller Skates",
+        "tier": 1
+    },
+    {
+        "id": 5662,
+        "name": "Enchanted Pixie Dust",
+        "tier": 4
+    },
+    {
+        "id": 5665,
+        "name": "Chillet",
+        "tier": 1
+    },
+    {
+        "id": 6150,
+        "name": "Trusty Chillet",
+        "tier": 4
+    }
+]

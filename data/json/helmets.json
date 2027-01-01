@@ -1,0 +1,477 @@
+[
+    {
+        "id": 37,
+        "name": "Goggles",
+        "tier": 1
+    },
+    {
+        "id": 88,
+        "name": "Mining Helmet",
+        "tier": 1
+    },
+    {
+        "id": 89,
+        "name": "Copper Helmet",
+        "tier": 1
+    },
+    {
+        "id": 90,
+        "name": "Iron Helmet",
+        "tier": 1
+    },
+    {
+        "id": 91,
+        "name": "Silver Helmet",
+        "tier": 1
+    },
+    {
+        "id": 92,
+        "name": "Gold Helmet",
+        "tier": 1
+    },
+    {
+        "id": 102,
+        "name": "Shadow Helmet",
+        "tier": 2
+    },
+    {
+        "id": 123,
+        "name": "Meteor Helmet",
+        "tier": 2
+    },
+    {
+        "id": 151,
+        "name": "Necro Helmet",
+        "tier": 3
+    },
+    {
+        "id": 228,
+        "name": "Jungle Hat",
+        "tier": 1
+    },
+    {
+        "id": 231,
+        "name": "Molten Helmet",
+        "tier": 3
+    },
+    {
+        "id": 238,
+        "name": "Wizard Hat",
+        "tier": 1
+    },
+    {
+        "id": 256,
+        "name": "Ninja Hood",
+        "tier": 2
+    },
+    {
+        "id": 268,
+        "name": "Diving Helmet",
+        "tier": 1
+    },
+    {
+        "id": 371,
+        "name": "Cobalt Hat",
+        "tier": 4
+    },
+    {
+        "id": 372,
+        "name": "Cobalt Helmet",
+        "tier": 4
+    },
+    {
+        "id": 373,
+        "name": "Cobalt Mask",
+        "tier": 4
+    },
+    {
+        "id": 376,
+        "name": "Mythril Hood",
+        "tier": 4
+    },
+    {
+        "id": 377,
+        "name": "Mythril Helmet",
+        "tier": 4
+    },
+    {
+        "id": 378,
+        "name": "Mythril Hat",
+        "tier": 4
+    },
+    {
+        "id": 400,
+        "name": "Adamantite Headgear",
+        "tier": 4
+    },
+    {
+        "id": 401,
+        "name": "Adamantite Helmet",
+        "tier": 4
+    },
+    {
+        "id": 402,
+        "name": "Adamantite Mask",
+        "tier": 4
+    },
+    {
+        "id": 553,
+        "name": "Hallowed Helmet",
+        "tier": 5
+    },
+    {
+        "id": 558,
+        "name": "Hallowed Headgear",
+        "tier": 5
+    },
+    {
+        "id": 559,
+        "name": "Hallowed Mask",
+        "tier": 5
+    },
+    {
+        "id": 684,
+        "name": "Frost Helmet",
+        "tier": 4
+    },
+    {
+        "id": 687,
+        "name": "Tin Helmet",
+        "tier": 1
+    },
+    {
+        "id": 690,
+        "name": "Lead Helmet",
+        "tier": 1
+    },
+    {
+        "id": 693,
+        "name": "Tungsten Helmet",
+        "tier": 1
+    },
+    {
+        "id": 696,
+        "name": "Platinum Helmet",
+        "tier": 1
+    },
+    {
+        "id": 727,
+        "name": "Wood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 730,
+        "name": "Ebonwood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 733,
+        "name": "Rich Mahogany Helmet",
+        "tier": 1
+    },
+    {
+        "id": 792,
+        "name": "Crimson Helmet",
+        "tier": 2
+    },
+    {
+        "id": 803,
+        "name": "Snow Hood",
+        "tier": 1
+    },
+    {
+        "id": 879,
+        "name": "Viking Helmet",
+        "tier": 1
+    },
+    {
+        "id": 894,
+        "name": "Cactus Helmet",
+        "tier": 1
+    },
+    {
+        "id": 924,
+        "name": "Shadewood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 954,
+        "name": "Ancient Iron Helmet",
+        "tier": 1
+    },
+    {
+        "id": 955,
+        "name": "Ancient Gold Helmet",
+        "tier": 1
+    },
+    {
+        "id": 956,
+        "name": "Ancient Shadow Helmet",
+        "tier": 2
+    },
+    {
+        "id": 959,
+        "name": "Ancient Necro Helmet",
+        "tier": 3
+    },
+    {
+        "id": 960,
+        "name": "Ancient Cobalt Helmet",
+        "tier": 1
+    },
+    {
+        "id": 978,
+        "name": "Pink Snow Hood",
+        "tier": 3
+    },
+    {
+        "id": 1001,
+        "name": "Chlorophyte Mask",
+        "tier": 5
+    },
+    {
+        "id": 1002,
+        "name": "Chlorophyte Helmet",
+        "tier": 5
+    },
+    {
+        "id": 1003,
+        "name": "Chlorophyte Headgear",
+        "tier": 5
+    },
+    {
+        "id": 1135,
+        "name": "Rain Hat",
+        "tier": 1
+    },
+    {
+        "id": 1159,
+        "name": "Tiki Mask",
+        "tier": 6
+    },
+    {
+        "id": 1205,
+        "name": "Palladium Mask",
+        "tier": 4
+    },
+    {
+        "id": 1206,
+        "name": "Palladium Helmet",
+        "tier": 4
+    },
+    {
+        "id": 1207,
+        "name": "Palladium Headgear",
+        "tier": 4
+    },
+    {
+        "id": 1210,
+        "name": "Orichalcum Mask",
+        "tier": 4
+    },
+    {
+        "id": 1211,
+        "name": "Orichalcum Helmet",
+        "tier": 4
+    },
+    {
+        "id": 1212,
+        "name": "Orichalcum Headgear",
+        "tier": 4
+    },
+    {
+        "id": 1215,
+        "name": "Titanium Mask",
+        "tier": 4
+    },
+    {
+        "id": 1216,
+        "name": "Titanium Helmet",
+        "tier": 4
+    },
+    {
+        "id": 1217,
+        "name": "Titanium Headgear",
+        "tier": 4
+    },
+    {
+        "id": 1316,
+        "name": "Turtle Helmet",
+        "tier": 5
+    },
+    {
+        "id": 1503,
+        "name": "Spectre Hood",
+        "tier": 6
+    },
+    {
+        "id": 1546,
+        "name": "Shroomite Headgear",
+        "tier": 6
+    },
+    {
+        "id": 1547,
+        "name": "Shroomite Mask",
+        "tier": 6
+    },
+    {
+        "id": 1548,
+        "name": "Shroomite Helmet",
+        "tier": 6
+    },
+    {
+        "id": 1731,
+        "name": "Pumpkin Helmet",
+        "tier": 1
+    },
+    {
+        "id": 1832,
+        "name": "Spooky Helmet",
+        "tier": 6
+    },
+    {
+        "id": 2189,
+        "name": "Spectre Mask",
+        "tier": 6
+    },
+    {
+        "id": 2199,
+        "name": "Beetle Helmet",
+        "tier": 6
+    },
+    {
+        "id": 2275,
+        "name": "Magic Hat",
+        "tier": 1
+    },
+    {
+        "id": 2361,
+        "name": "Bee Headgear",
+        "tier": 2
+    },
+    {
+        "id": 2370,
+        "name": "Spider Mask",
+        "tier": 4
+    },
+    {
+        "id": 2509,
+        "name": "Boreal Wood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 2512,
+        "name": "Palm Wood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 3109,
+        "name": "Night Vision Helmet",
+        "tier": 1
+    },
+    {
+        "id": 3187,
+        "name": "Gladiator Helmet",
+        "tier": 1
+    },
+    {
+        "id": 3266,
+        "name": "Obsidian Outlaw Hat",
+        "tier": 2
+    },
+    {
+        "id": 3374,
+        "name": "Fossil Helmet",
+        "tier": 1
+    },
+    {
+        "id": 3776,
+        "name": "Forbidden Mask",
+        "tier": 4
+    },
+    {
+        "id": 3797,
+        "name": "Apprentice's Hat",
+        "tier": 5
+    },
+    {
+        "id": 3800,
+        "name": "Squire's Great Helm",
+        "tier": 5
+    },
+    {
+        "id": 3803,
+        "name": "Huntress's Wig",
+        "tier": 5
+    },
+    {
+        "id": 3806,
+        "name": "Monk's Bushy Brow Bald Cap",
+        "tier": 5
+    },
+    {
+        "id": 3871,
+        "name": "Valhalla Knight's Helm",
+        "tier": 6
+    },
+    {
+        "id": 3874,
+        "name": "Dark Artist's Hat",
+        "tier": 6
+    },
+    {
+        "id": 3877,
+        "name": "Red Riding Hood",
+        "tier": 6
+    },
+    {
+        "id": 3880,
+        "name": "Shinobi Infiltrator's Helmet",
+        "tier": 6
+    },
+    {
+        "id": 4008,
+        "name": "Ultrabright Helmet",
+        "tier": 2
+    },
+    {
+        "id": 4873,
+        "name": "Hallowed Hood",
+        "tier": 5
+    },
+    {
+        "id": 4896,
+        "name": "Ancient Hallowed Mask",
+        "tier": 5
+    },
+    {
+        "id": 4897,
+        "name": "Ancient Hallowed Helmet",
+        "tier": 5
+    },
+    {
+        "id": 4898,
+        "name": "Ancient Hallowed Headgear",
+        "tier": 5
+    },
+    {
+        "id": 4899,
+        "name": "Ancient Hallowed Hood",
+        "tier": 5
+    },
+    {
+        "id": 4982,
+        "name": "Crystal Assassin Hood",
+        "tier": 4
+    },
+    {
+        "id": 5279,
+        "name": "Ash Wood Helmet",
+        "tier": 1
+    },
+    {
+        "id": 5524,
+        "name": "Chlorophyte Visor",
+        "tier": 5
+    }
+]

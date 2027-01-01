@@ -1,0 +1,307 @@
+[
+    {
+        "id": 76,
+        "name": "Copper Greaves",
+        "tier": 1
+    },
+    {
+        "id": 77,
+        "name": "Iron Greaves",
+        "tier": 1
+    },
+    {
+        "id": 78,
+        "name": "Silver Greaves",
+        "tier": 1
+    },
+    {
+        "id": 79,
+        "name": "Gold Greaves",
+        "tier": 1
+    },
+    {
+        "id": 100,
+        "name": "Shadow Greaves",
+        "tier": 2
+    },
+    {
+        "id": 125,
+        "name": "Meteor Leggings",
+        "tier": 2
+    },
+    {
+        "id": 153,
+        "name": "Necro Greaves",
+        "tier": 3
+    },
+    {
+        "id": 230,
+        "name": "Jungle Pants",
+        "tier": 1
+    },
+    {
+        "id": 233,
+        "name": "Molten Greaves",
+        "tier": 3
+    },
+    {
+        "id": 258,
+        "name": "Ninja Pants",
+        "tier": 2
+    },
+    {
+        "id": 375,
+        "name": "Cobalt Leggings",
+        "tier": 4
+    },
+    {
+        "id": 380,
+        "name": "Mythril Greaves",
+        "tier": 4
+    },
+    {
+        "id": 404,
+        "name": "Adamantite Leggings",
+        "tier": 4
+    },
+    {
+        "id": 411,
+        "name": "Mining Pants",
+        "tier": 1
+    },
+    {
+        "id": 552,
+        "name": "Hallowed Greaves",
+        "tier": 5
+    },
+    {
+        "id": 686,
+        "name": "Frost Leggings",
+        "tier": 4
+    },
+    {
+        "id": 689,
+        "name": "Tin Greaves",
+        "tier": 1
+    },
+    {
+        "id": 692,
+        "name": "Lead Greaves",
+        "tier": 1
+    },
+    {
+        "id": 695,
+        "name": "Tungsten Greaves",
+        "tier": 1
+    },
+    {
+        "id": 698,
+        "name": "Platinum Greaves",
+        "tier": 1
+    },
+    {
+        "id": 729,
+        "name": "Wood Greaves",
+        "tier": 1
+    },
+    {
+        "id": 732,
+        "name": "Ebonwood Greaves",
+        "tier": 1
+    },
+    {
+        "id": 735,
+        "name": "Rich Mahogany Greaves",
+        "tier": 1
+    },
+    {
+        "id": 794,
+        "name": "Crimson Greaves",
+        "tier": 2
+    },
+    {
+        "id": 805,
+        "name": "Snow Pants",
+        "tier": 1
+    },
+    {
+        "id": 896,
+        "name": "Cactus Leggings",
+        "tier": 1
+    },
+    {
+        "id": 926,
+        "name": "Shadewood Greaves",
+        "tier": 1
+    },
+    {
+        "id": 958,
+        "name": "Ancient Shadow Greaves",
+        "tier": 2
+    },
+    {
+        "id": 962,
+        "name": "Ancient Cobalt Leggings",
+        "tier": 1
+    },
+    {
+        "id": 980,
+        "name": "Pink Snow Pants",
+        "tier": 3
+    },
+    {
+        "id": 1005,
+        "name": "Chlorophyte Greaves",
+        "tier": 5
+    },
+    {
+        "id": 1161,
+        "name": "Tiki Pants",
+        "tier": 6
+    },
+    {
+        "id": 1209,
+        "name": "Palladium Leggings",
+        "tier": 4
+    },
+    {
+        "id": 1214,
+        "name": "Orichalcum Leggings",
+        "tier": 4
+    },
+    {
+        "id": 1219,
+        "name": "Titanium Leggings",
+        "tier": 4
+    },
+    {
+        "id": 1318,
+        "name": "Turtle Leggings",
+        "tier": 5
+    },
+    {
+        "id": 1505,
+        "name": "Spectre Pants",
+        "tier": 6
+    },
+    {
+        "id": 1550,
+        "name": "Shroomite Leggings",
+        "tier": 6
+    },
+    {
+        "id": 1733,
+        "name": "Pumpkin Leggings",
+        "tier": 1
+    },
+    {
+        "id": 1834,
+        "name": "Spooky Leggings",
+        "tier": 6
+    },
+    {
+        "id": 2202,
+        "name": "Beetle Leggings",
+        "tier": 6
+    },
+    {
+        "id": 2363,
+        "name": "Bee Greaves",
+        "tier": 2
+    },
+    {
+        "id": 2372,
+        "name": "Spider Greaves",
+        "tier": 4
+    },
+    {
+        "id": 2511,
+        "name": "Boreal Wood Greaves",
+        "tier": 1
+    },
+    {
+        "id": 2514,
+        "name": "Palm Wood Greaves",
+        "tier": 1
+    },
+    {
+        "id": 3189,
+        "name": "Gladiator Leggings",
+        "tier": 1
+    },
+    {
+        "id": 3268,
+        "name": "Obsidian Pants",
+        "tier": 2
+    },
+    {
+        "id": 3376,
+        "name": "Fossil Greaves",
+        "tier": 1
+    },
+    {
+        "id": 3770,
+        "name": "Djinn's Curse",
+        "tier": 4
+    },
+    {
+        "id": 3778,
+        "name": "Forbidden Treads",
+        "tier": 4
+    },
+    {
+        "id": 3799,
+        "name": "Apprentice's Trousers",
+        "tier": 5
+    },
+    {
+        "id": 3802,
+        "name": "Squire's Greaves",
+        "tier": 5
+    },
+    {
+        "id": 3805,
+        "name": "Huntress's Pants",
+        "tier": 5
+    },
+    {
+        "id": 3808,
+        "name": "Monk's Pants",
+        "tier": 5
+    },
+    {
+        "id": 3873,
+        "name": "Valhalla Knight's Greaves",
+        "tier": 6
+    },
+    {
+        "id": 3876,
+        "name": "Dark Artist's Leggings",
+        "tier": 6
+    },
+    {
+        "id": 3879,
+        "name": "Red Riding Leggings",
+        "tier": 6
+    },
+    {
+        "id": 3882,
+        "name": "Shinobi Infiltrator's Pants",
+        "tier": 6
+    },
+    {
+        "id": 4984,
+        "name": "Crystal Assassin Pants",
+        "tier": 4
+    },
+    {
+        "id": 5001,
+        "name": "Moon Lord Legs",
+        "tier": 1
+    },
+    {
+        "id": 5281,
+        "name": "Ash Wood Greaves",
+        "tier": 1
+    }
+]

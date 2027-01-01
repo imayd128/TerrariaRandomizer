@@ -1,0 +1,2087 @@
+[
+    {
+        "id": 4,
+        "name": "Iron Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 6,
+        "name": "Iron Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 24,
+        "name": "Wooden Sword",
+        "tier": 1
+    },
+    {
+        "id": 39,
+        "name": "Wooden Bow",
+        "tier": 1
+    },
+    {
+        "id": 42,
+        "name": "Shuriken",
+        "tier": 1
+    },
+    {
+        "id": 44,
+        "name": "Demon Bow",
+        "tier": 1
+    },
+    {
+        "id": 46,
+        "name": "Light's Bane",
+        "tier": 1
+    },
+    {
+        "id": 55,
+        "name": "Enchanted Boomerang",
+        "tier": 1
+    },
+    {
+        "id": 64,
+        "name": "Vilethorn",
+        "tier": 1
+    },
+    {
+        "id": 65,
+        "name": "Starfury",
+        "tier": 1
+    },
+    {
+        "id": 95,
+        "name": "Flintlock Pistol",
+        "tier": 1
+    },
+    {
+        "id": 96,
+        "name": "Musket",
+        "tier": 1
+    },
+    {
+        "id": 98,
+        "name": "Minishark",
+        "tier": 1
+    },
+    {
+        "id": 99,
+        "name": "Iron Bow",
+        "tier": 1
+    },
+    {
+        "id": 112,
+        "name": "Flower of Fire",
+        "tier": 3
+    },
+    {
+        "id": 113,
+        "name": "Magic Missile",
+        "tier": 3
+    },
+    {
+        "id": 119,
+        "name": "Flamarang",
+        "tier": 3
+    },
+    {
+        "id": 120,
+        "name": "Molten Fury",
+        "tier": 3
+    },
+    {
+        "id": 121,
+        "name": "Volcano",
+        "tier": 3
+    },
+    {
+        "id": 127,
+        "name": "Space Gun",
+        "tier": 2
+    },
+    {
+        "id": 155,
+        "name": "Muramasa",
+        "tier": 3
+    },
+    {
+        "id": 157,
+        "name": "Aqua Scepter",
+        "tier": 3
+    },
+    {
+        "id": 160,
+        "name": "Harpoon",
+        "tier": 1
+    },
+    {
+        "id": 161,
+        "name": "Spiky Ball",
+        "tier": 1
+    },
+    {
+        "id": 162,
+        "name": "Ball O' Hurt",
+        "tier": 1
+    },
+    {
+        "id": 163,
+        "name": "Blue Moon",
+        "tier": 3
+    },
+    {
+        "id": 164,
+        "name": "Handgun",
+        "tier": 3
+    },
+    {
+        "id": 165,
+        "name": "Water Bolt",
+        "tier": 3
+    },
+    {
+        "id": 166,
+        "name": "Bomb",
+        "tier": 1
+    },
+    {
+        "id": 167,
+        "name": "Dynamite",
+        "tier": 1
+    },
+    {
+        "id": 168,
+        "name": "Grenade",
+        "tier": 1
+    },
+    {
+        "id": 186,
+        "name": "Breathing Reed",
+        "tier": 1
+    },
+    {
+        "id": 190,
+        "name": "Blade of Grass",
+        "tier": 1
+    },
+    {
+        "id": 191,
+        "name": "Thorn Chakram",
+        "tier": 1
+    },
+    {
+        "id": 197,
+        "name": "Star Cannon",
+        "tier": 2
+    },
+    {
+        "id": 198,
+        "name": "Blue Phaseblade",
+        "tier": 2
+    },
+    {
+        "id": 218,
+        "name": "Flamelash",
+        "tier": 3
+    },
+    {
+        "id": 219,
+        "name": "Phoenix Blaster",
+        "tier": 3
+    },
+    {
+        "id": 220,
+        "name": "Sunfury",
+        "tier": 3
+    },
+    {
+        "id": 266,
+        "name": "Sandgun",
+        "tier": 2
+    },
+    {
+        "id": 272,
+        "name": "Demon Scythe",
+        "tier": 2
+    },
+    {
+        "id": 273,
+        "name": "Night's Edge",
+        "tier": 3
+    },
+    {
+        "id": 274,
+        "name": "Dark Lance",
+        "tier": 3
+    },
+    {
+        "id": 277,
+        "name": "Trident",
+        "tier": 1
+    },
+    {
+        "id": 279,
+        "name": "Throwing Knife",
+        "tier": 1
+    },
+    {
+        "id": 280,
+        "name": "Spear",
+        "tier": 1
+    },
+    {
+        "id": 281,
+        "name": "Blowpipe",
+        "tier": 1
+    },
+    {
+        "id": 284,
+        "name": "Wooden Boomerang",
+        "tier": 1
+    },
+    {
+        "id": 287,
+        "name": "Poisoned Knife",
+        "tier": 1
+    },
+    {
+        "id": 368,
+        "name": "Excalibur",
+        "tier": 4
+    },
+    {
+        "id": 389,
+        "name": "Dao of Pow",
+        "tier": 4
+    },
+    {
+        "id": 390,
+        "name": "Mythril Halberd",
+        "tier": 4
+    },
+    {
+        "id": 406,
+        "name": "Adamantite Glaive",
+        "tier": 4
+    },
+    {
+        "id": 422,
+        "name": "Holy Water",
+        "tier": 4
+    },
+    {
+        "id": 423,
+        "name": "Unholy Water",
+        "tier": 1
+    },
+    {
+        "id": 426,
+        "name": "Breaker Blade",
+        "tier": 4
+    },
+    {
+        "id": 434,
+        "name": "Clockwork Assault Rifle",
+        "tier": 4
+    },
+    {
+        "id": 435,
+        "name": "Cobalt Repeater",
+        "tier": 4
+    },
+    {
+        "id": 436,
+        "name": "Mythril Repeater",
+        "tier": 4
+    },
+    {
+        "id": 481,
+        "name": "Adamantite Repeater",
+        "tier": 4
+    },
+    {
+        "id": 482,
+        "name": "Adamantite Sword",
+        "tier": 4
+    },
+    {
+        "id": 483,
+        "name": "Cobalt Sword",
+        "tier": 4
+    },
+    {
+        "id": 484,
+        "name": "Mythril Sword",
+        "tier": 4
+    },
+    {
+        "id": 494,
+        "name": "Magical Harp",
+        "tier": 5
+    },
+    {
+        "id": 495,
+        "name": "Rainbow Rod",
+        "tier": 5
+    },
+    {
+        "id": 496,
+        "name": "Ice Rod",
+        "tier": 4
+    },
+    {
+        "id": 506,
+        "name": "Flamethrower",
+        "tier": 5
+    },
+    {
+        "id": 514,
+        "name": "Laser Rifle",
+        "tier": 4
+    },
+    {
+        "id": 517,
+        "name": "Magic Dagger",
+        "tier": 4
+    },
+    {
+        "id": 518,
+        "name": "Crystal Storm",
+        "tier": 4
+    },
+    {
+        "id": 519,
+        "name": "Cursed Flames",
+        "tier": 4
+    },
+    {
+        "id": 533,
+        "name": "Megashark",
+        "tier": 5
+    },
+    {
+        "id": 534,
+        "name": "Shotgun",
+        "tier": 4
+    },
+    {
+        "id": 537,
+        "name": "Cobalt Naginata",
+        "tier": 4
+    },
+    {
+        "id": 550,
+        "name": "Gungnir",
+        "tier": 4
+    },
+    {
+        "id": 561,
+        "name": "Light Disc",
+        "tier": 5
+    },
+    {
+        "id": 578,
+        "name": "Hallowed Repeater",
+        "tier": 5
+    },
+    {
+        "id": 653,
+        "name": "Ebonwood Sword",
+        "tier": 1
+    },
+    {
+        "id": 655,
+        "name": "Ebonwood Bow",
+        "tier": 1
+    },
+    {
+        "id": 656,
+        "name": "Rich Mahogany Sword",
+        "tier": 1
+    },
+    {
+        "id": 658,
+        "name": "Rich Mahogany Bow",
+        "tier": 1
+    },
+    {
+        "id": 670,
+        "name": "Ice Boomerang",
+        "tier": 1
+    },
+    {
+        "id": 671,
+        "name": "Keybrand",
+        "tier": 6
+    },
+    {
+        "id": 672,
+        "name": "Cutlass",
+        "tier": 4
+    },
+    {
+        "id": 674,
+        "name": "True Excalibur",
+        "tier": 5
+    },
+    {
+        "id": 675,
+        "name": "True Night's Edge",
+        "tier": 5
+    },
+    {
+        "id": 676,
+        "name": "Frostbrand",
+        "tier": 4
+    },
+    {
+        "id": 679,
+        "name": "Tactical Shotgun",
+        "tier": 6
+    },
+    {
+        "id": 682,
+        "name": "Marrow",
+        "tier": 4
+    },
+    {
+        "id": 683,
+        "name": "Unholy Trident",
+        "tier": 5
+    },
+    {
+        "id": 723,
+        "name": "Beam Sword",
+        "tier": 4
+    },
+    {
+        "id": 724,
+        "name": "Ice Blade",
+        "tier": 1
+    },
+    {
+        "id": 725,
+        "name": "Ice Bow",
+        "tier": 4
+    },
+    {
+        "id": 726,
+        "name": "Frost Staff",
+        "tier": 4
+    },
+    {
+        "id": 739,
+        "name": "Amethyst Staff",
+        "tier": 1
+    },
+    {
+        "id": 740,
+        "name": "Topaz Staff",
+        "tier": 1
+    },
+    {
+        "id": 741,
+        "name": "Sapphire Staff",
+        "tier": 1
+    },
+    {
+        "id": 742,
+        "name": "Emerald Staff",
+        "tier": 1
+    },
+    {
+        "id": 743,
+        "name": "Ruby Staff",
+        "tier": 1
+    },
+    {
+        "id": 744,
+        "name": "Diamond Staff",
+        "tier": 1
+    },
+    {
+        "id": 756,
+        "name": "Mushroom Spear",
+        "tier": 5
+    },
+    {
+        "id": 757,
+        "name": "Terra Blade",
+        "tier": 6
+    },
+    {
+        "id": 758,
+        "name": "Grenade Launcher",
+        "tier": 6
+    },
+    {
+        "id": 759,
+        "name": "Rocket Launcher",
+        "tier": 6
+    },
+    {
+        "id": 760,
+        "name": "Proximity Mine Launcher",
+        "tier": 6
+    },
+    {
+        "id": 788,
+        "name": "Nettle Burst",
+        "tier": 6
+    },
+    {
+        "id": 795,
+        "name": "Blood Butcherer",
+        "tier": 1
+    },
+    {
+        "id": 796,
+        "name": "Tendon Bow",
+        "tier": 1
+    },
+    {
+        "id": 800,
+        "name": "The Undertaker",
+        "tier": 1
+    },
+    {
+        "id": 801,
+        "name": "The Meatball",
+        "tier": 2
+    },
+    {
+        "id": 802,
+        "name": "The Rotted Fork",
+        "tier": 1
+    },
+    {
+        "id": 881,
+        "name": "Cactus Sword",
+        "tier": 1
+    },
+    {
+        "id": 905,
+        "name": "Coin Gun",
+        "tier": 4
+    },
+    {
+        "id": 921,
+        "name": "Shadewood Sword",
+        "tier": 1
+    },
+    {
+        "id": 923,
+        "name": "Shadewood Bow",
+        "tier": 1
+    },
+    {
+        "id": 928,
+        "name": "Cannon",
+        "tier": 4
+    },
+    {
+        "id": 946,
+        "name": "Umbrella",
+        "tier": 1
+    },
+    {
+        "id": 949,
+        "name": "Snowball",
+        "tier": 1
+    },
+    {
+        "id": 951,
+        "name": "Snowball Launcher",
+        "tier": 1
+    },
+    {
+        "id": 964,
+        "name": "Boomstick",
+        "tier": 1
+    },
+    {
+        "id": 986,
+        "name": "Blowgun",
+        "tier": 4
+    },
+    {
+        "id": 989,
+        "name": "Enchanted Sword",
+        "tier": 1
+    },
+    {
+        "id": 1121,
+        "name": "Bee Gun",
+        "tier": 2
+    },
+    {
+        "id": 1122,
+        "name": "Possessed Hatchet",
+        "tier": 6
+    },
+    {
+        "id": 1123,
+        "name": "Bee Keeper",
+        "tier": 2
+    },
+    {
+        "id": 1130,
+        "name": "Beenade",
+        "tier": 2
+    },
+    {
+        "id": 1155,
+        "name": "Wasp Gun",
+        "tier": 6
+    },
+    {
+        "id": 1156,
+        "name": "Piranha Gun",
+        "tier": 6
+    },
+    {
+        "id": 1157,
+        "name": "Pygmy Staff",
+        "tier": 6
+    },
+    {
+        "id": 1166,
+        "name": "Bone Sword",
+        "tier": 1
+    },
+    {
+        "id": 1178,
+        "name": "Leaf Blower",
+        "tier": 6
+    },
+    {
+        "id": 1185,
+        "name": "Palladium Sword",
+        "tier": 4
+    },
+    {
+        "id": 1186,
+        "name": "Palladium Pike",
+        "tier": 4
+    },
+    {
+        "id": 1187,
+        "name": "Palladium Repeater",
+        "tier": 4
+    },
+    {
+        "id": 1192,
+        "name": "Orichalcum Sword",
+        "tier": 4
+    },
+    {
+        "id": 1193,
+        "name": "Orichalcum Halberd",
+        "tier": 4
+    },
+    {
+        "id": 1194,
+        "name": "Orichalcum Repeater",
+        "tier": 4
+    },
+    {
+        "id": 1199,
+        "name": "Titanium Sword",
+        "tier": 4
+    },
+    {
+        "id": 1200,
+        "name": "Titanium Trident",
+        "tier": 4
+    },
+    {
+        "id": 1201,
+        "name": "Titanium Repeater",
+        "tier": 4
+    },
+    {
+        "id": 1226,
+        "name": "Chlorophyte Claymore",
+        "tier": 5
+    },
+    {
+        "id": 1227,
+        "name": "Chlorophyte Saber",
+        "tier": 5
+    },
+    {
+        "id": 1228,
+        "name": "Chlorophyte Partisan",
+        "tier": 5
+    },
+    {
+        "id": 1229,
+        "name": "Chlorophyte Shotbow",
+        "tier": 5
+    },
+    {
+        "id": 1244,
+        "name": "Nimbus Rod",
+        "tier": 4
+    },
+    {
+        "id": 1254,
+        "name": "Sniper Rifle",
+        "tier": 6
+    },
+    {
+        "id": 1255,
+        "name": "Venus Magnum",
+        "tier": 6
+    },
+    {
+        "id": 1256,
+        "name": "Crimson Rod",
+        "tier": 1
+    },
+    {
+        "id": 1258,
+        "name": "Stynger",
+        "tier": 6
+    },
+    {
+        "id": 1259,
+        "name": "Flower Pow",
+        "tier": 6
+    },
+    {
+        "id": 1260,
+        "name": "Rainbow Gun",
+        "tier": 6
+    },
+    {
+        "id": 1264,
+        "name": "Flower of Frost",
+        "tier": 4
+    },
+    {
+        "id": 1265,
+        "name": "Uzi",
+        "tier": 4
+    },
+    {
+        "id": 1266,
+        "name": "Magnet Sphere",
+        "tier": 6
+    },
+    {
+        "id": 1295,
+        "name": "Heat Ray",
+        "tier": 6
+    },
+    {
+        "id": 1296,
+        "name": "Staff of Earth",
+        "tier": 6
+    },
+    {
+        "id": 1297,
+        "name": "Golem Fist",
+        "tier": 6
+    },
+    {
+        "id": 1304,
+        "name": "Zombie Arm",
+        "tier": 1
+    },
+    {
+        "id": 1305,
+        "name": "The Axe",
+        "tier": 6
+    },
+    {
+        "id": 1306,
+        "name": "Ice Sickle",
+        "tier": 4
+    },
+    {
+        "id": 1308,
+        "name": "Poison Staff",
+        "tier": 4
+    },
+    {
+        "id": 1309,
+        "name": "Slime Staff",
+        "tier": 1
+    },
+    {
+        "id": 1313,
+        "name": "Book of Skulls",
+        "tier": 3
+    },
+    {
+        "id": 1314,
+        "name": "KO Cannon",
+        "tier": 4
+    },
+    {
+        "id": 1319,
+        "name": "Snowball Cannon",
+        "tier": 1
+    },
+    {
+        "id": 1324,
+        "name": "Bananarang",
+        "tier": 4
+    },
+    {
+        "id": 1325,
+        "name": "Chain Knife",
+        "tier": 1
+    },
+    {
+        "id": 1327,
+        "name": "Death Sickle",
+        "tier": 5
+    },
+    {
+        "id": 1336,
+        "name": "Golden Shower",
+        "tier": 4
+    },
+    {
+        "id": 1337,
+        "name": "Bunny Cannon",
+        "tier": 5
+    },
+    {
+        "id": 1444,
+        "name": "Shadowbeam Staff",
+        "tier": 6
+    },
+    {
+        "id": 1445,
+        "name": "Inferno Fork",
+        "tier": 6
+    },
+    {
+        "id": 1446,
+        "name": "Spectre Staff",
+        "tier": 6
+    },
+    {
+        "id": 1513,
+        "name": "Paladin's Hammer",
+        "tier": 6
+    },
+    {
+        "id": 1569,
+        "name": "Vampire Knives",
+        "tier": 6
+    },
+    {
+        "id": 1571,
+        "name": "Scourge of the Corruptor",
+        "tier": 6
+    },
+    {
+        "id": 1572,
+        "name": "Staff of the Frost Hydra",
+        "tier": 6
+    },
+    {
+        "id": 1782,
+        "name": "Candy Corn Rifle",
+        "tier": 6
+    },
+    {
+        "id": 1784,
+        "name": "Jack 'O Lantern Launcher",
+        "tier": 6
+    },
+    {
+        "id": 1786,
+        "name": "Sickle",
+        "tier": 1
+    },
+    {
+        "id": 1801,
+        "name": "Bat Scepter",
+        "tier": 6
+    },
+    {
+        "id": 1802,
+        "name": "Raven Staff",
+        "tier": 6
+    },
+    {
+        "id": 1825,
+        "name": "Bloody Machete",
+        "tier": 1
+    },
+    {
+        "id": 1826,
+        "name": "The Horseman's Blade",
+        "tier": 6
+    },
+    {
+        "id": 1827,
+        "name": "Bladed Glove",
+        "tier": 1
+    },
+    {
+        "id": 1835,
+        "name": "Stake Launcher",
+        "tier": 6
+    },
+    {
+        "id": 1870,
+        "name": "Red Ryder",
+        "tier": 1
+    },
+    {
+        "id": 1909,
+        "name": "Candy Cane Sword",
+        "tier": 1
+    },
+    {
+        "id": 1910,
+        "name": "Elf Melter",
+        "tier": 6
+    },
+    {
+        "id": 1913,
+        "name": "Star Anise",
+        "tier": 1
+    },
+    {
+        "id": 1918,
+        "name": "Fruitcake Chakram",
+        "tier": 1
+    },
+    {
+        "id": 1928,
+        "name": "Christmas Tree Sword",
+        "tier": 6
+    },
+    {
+        "id": 1929,
+        "name": "Chain Gun",
+        "tier": 6
+    },
+    {
+        "id": 1930,
+        "name": "Razorpine",
+        "tier": 6
+    },
+    {
+        "id": 1931,
+        "name": "Blizzard Staff",
+        "tier": 6
+    },
+    {
+        "id": 1946,
+        "name": "Snowman Cannon",
+        "tier": 6
+    },
+    {
+        "id": 1947,
+        "name": "North Pole",
+        "tier": 6
+    },
+    {
+        "id": 2188,
+        "name": "Venom Staff",
+        "tier": 5
+    },
+    {
+        "id": 2223,
+        "name": "Pulse Bow",
+        "tier": 5
+    },
+    {
+        "id": 2269,
+        "name": "Revolver",
+        "tier": 1
+    },
+    {
+        "id": 2270,
+        "name": "Gatligator",
+        "tier": 4
+    },
+    {
+        "id": 2273,
+        "name": "Katana",
+        "tier": 1
+    },
+    {
+        "id": 2331,
+        "name": "Obsidian Swordfish",
+        "tier": 4
+    },
+    {
+        "id": 2332,
+        "name": "Swordfish",
+        "tier": 1
+    },
+    {
+        "id": 2364,
+        "name": "Hornet Staff",
+        "tier": 2
+    },
+    {
+        "id": 2365,
+        "name": "Imp Staff",
+        "tier": 3
+    },
+    {
+        "id": 2366,
+        "name": "Queen Spider Staff",
+        "tier": 4
+    },
+    {
+        "id": 2424,
+        "name": "Anchor",
+        "tier": 4
+    },
+    {
+        "id": 2515,
+        "name": "Palm Wood Bow",
+        "tier": 1
+    },
+    {
+        "id": 2517,
+        "name": "Palm Wood Sword",
+        "tier": 1
+    },
+    {
+        "id": 2535,
+        "name": "Optic Staff",
+        "tier": 5
+    },
+    {
+        "id": 2584,
+        "name": "Pirate Staff",
+        "tier": 4
+    },
+    {
+        "id": 2590,
+        "name": "Molotov Cocktail",
+        "tier": 1
+    },
+    {
+        "id": 2608,
+        "name": "Falcon Blade",
+        "tier": 1
+    },
+    {
+        "id": 2611,
+        "name": "Flairon",
+        "tier": 5
+    },
+    {
+        "id": 2621,
+        "name": "Tempest Staff",
+        "tier": 5
+    },
+    {
+        "id": 2622,
+        "name": "Razorblade Typhoon",
+        "tier": 5
+    },
+    {
+        "id": 2623,
+        "name": "Bubble Gun",
+        "tier": 5
+    },
+    {
+        "id": 2624,
+        "name": "Tsunami",
+        "tier": 5
+    },
+    {
+        "id": 2745,
+        "name": "Boreal Wood Sword",
+        "tier": 1
+    },
+    {
+        "id": 2747,
+        "name": "Boreal Wood Bow",
+        "tier": 1
+    },
+    {
+        "id": 2749,
+        "name": "Xeno Staff",
+        "tier": 6
+    },
+    {
+        "id": 2750,
+        "name": "Meteor Staff",
+        "tier": 4
+    },
+    {
+        "id": 2795,
+        "name": "Laser Machinegun",
+        "tier": 6
+    },
+    {
+        "id": 2796,
+        "name": "Electrosphere Launcher",
+        "tier": 6
+    },
+    {
+        "id": 2797,
+        "name": "Xenopopper",
+        "tier": 6
+    },
+    {
+        "id": 2880,
+        "name": "Influx Waver",
+        "tier": 6
+    },
+    {
+        "id": 2882,
+        "name": "Charged Blaster Cannon",
+        "tier": 6
+    },
+    {
+        "id": 2888,
+        "name": "The Bee's Knees",
+        "tier": 2
+    },
+    {
+        "id": 3006,
+        "name": "Life Drain",
+        "tier": 4
+    },
+    {
+        "id": 3007,
+        "name": "Dart Pistol",
+        "tier": 4
+    },
+    {
+        "id": 3008,
+        "name": "Dart Rifle",
+        "tier": 4
+    },
+    {
+        "id": 3012,
+        "name": "Chain Guillotines",
+        "tier": 4
+    },
+    {
+        "id": 3013,
+        "name": "Fetid Baghnakhs",
+        "tier": 4
+    },
+    {
+        "id": 3014,
+        "name": "Clinger Staff",
+        "tier": 4
+    },
+    {
+        "id": 3018,
+        "name": "Seedler",
+        "tier": 6
+    },
+    {
+        "id": 3019,
+        "name": "Hellwing Bow",
+        "tier": 3
+    },
+    {
+        "id": 3029,
+        "name": "Daedalus Stormbow",
+        "tier": 4
+    },
+    {
+        "id": 3030,
+        "name": "Flying Knife",
+        "tier": 4
+    },
+    {
+        "id": 3051,
+        "name": "Crystal Vile Shard",
+        "tier": 4
+    },
+    {
+        "id": 3052,
+        "name": "Shadowflame Bow",
+        "tier": 4
+    },
+    {
+        "id": 3053,
+        "name": "Shadowflame Hex Doll",
+        "tier": 4
+    },
+    {
+        "id": 3054,
+        "name": "Shadowflame Knife",
+        "tier": 4
+    },
+    {
+        "id": 3069,
+        "name": "Wand of Sparking",
+        "tier": 1
+    },
+    {
+        "id": 3094,
+        "name": "Javelin",
+        "tier": 1
+    },
+    {
+        "id": 3098,
+        "name": "Butcher's Chainsaw",
+        "tier": 6
+    },
+    {
+        "id": 3105,
+        "name": "Toxic Flask",
+        "tier": 6
+    },
+    {
+        "id": 3106,
+        "name": "Psycho Knife",
+        "tier": 6
+    },
+    {
+        "id": 3107,
+        "name": "Nail Gun",
+        "tier": 6
+    },
+    {
+        "id": 3197,
+        "name": "Frost Daggerfish",
+        "tier": 1
+    },
+    {
+        "id": 3209,
+        "name": "Crystal Serpent",
+        "tier": 4
+    },
+    {
+        "id": 3210,
+        "name": "Toxikarp",
+        "tier": 4
+    },
+    {
+        "id": 3211,
+        "name": "Bladetongue",
+        "tier": 4
+    },
+    {
+        "id": 3249,
+        "name": "Deadly Sphere Staff",
+        "tier": 6
+    },
+    {
+        "id": 3258,
+        "name": "Slap Hand",
+        "tier": 6
+    },
+    {
+        "id": 3262,
+        "name": "Code 1",
+        "tier": 2
+    },
+    {
+        "id": 3269,
+        "name": "Medusa Head",
+        "tier": 4
+    },
+    {
+        "id": 3278,
+        "name": "Wooden Yoyo",
+        "tier": 1
+    },
+    {
+        "id": 3279,
+        "name": "Malaise",
+        "tier": 1
+    },
+    {
+        "id": 3280,
+        "name": "Artery",
+        "tier": 1
+    },
+    {
+        "id": 3281,
+        "name": "Amazon",
+        "tier": 1
+    },
+    {
+        "id": 3282,
+        "name": "Cascade",
+        "tier": 3
+    },
+    {
+        "id": 3283,
+        "name": "Chik",
+        "tier": 4
+    },
+    {
+        "id": 3284,
+        "name": "Code 2",
+        "tier": 5
+    },
+    {
+        "id": 3285,
+        "name": "Rally",
+        "tier": 1
+    },
+    {
+        "id": 3286,
+        "name": "Yelets",
+        "tier": 6
+    },
+    {
+        "id": 3287,
+        "name": "Red's Throw",
+        "tier": 5
+    },
+    {
+        "id": 3288,
+        "name": "Valkyrie Yoyo",
+        "tier": 5
+    },
+    {
+        "id": 3289,
+        "name": "Amarok",
+        "tier": 4
+    },
+    {
+        "id": 3290,
+        "name": "Hel-Fire",
+        "tier": 4
+    },
+    {
+        "id": 3291,
+        "name": "Kraken",
+        "tier": 6
+    },
+    {
+        "id": 3292,
+        "name": "The Eye of Cthulhu",
+        "tier": 6
+    },
+    {
+        "id": 3315,
+        "name": "Format:C",
+        "tier": 5
+    },
+    {
+        "id": 3316,
+        "name": "Gradient",
+        "tier": 4
+    },
+    {
+        "id": 3317,
+        "name": "Valor",
+        "tier": 3
+    },
+    {
+        "id": 3349,
+        "name": "Exotic Scimitar",
+        "tier": 1
+    },
+    {
+        "id": 3350,
+        "name": "Paintball Gun",
+        "tier": 1
+    },
+    {
+        "id": 3352,
+        "name": "Stylish Scissors",
+        "tier": 1
+    },
+    {
+        "id": 3377,
+        "name": "Amber Staff",
+        "tier": 1
+    },
+    {
+        "id": 3378,
+        "name": "Bone Javelin",
+        "tier": 1
+    },
+    {
+        "id": 3379,
+        "name": "Bone Throwing Knife",
+        "tier": 1
+    },
+    {
+        "id": 3473,
+        "name": "Solar Eruption",
+        "tier": 6
+    },
+    {
+        "id": 3474,
+        "name": "Stardust Cell Staff",
+        "tier": 6
+    },
+    {
+        "id": 3475,
+        "name": "Vortex Beater",
+        "tier": 6
+    },
+    {
+        "id": 3476,
+        "name": "Nebula Arcanum",
+        "tier": 6
+    },
+    {
+        "id": 3477,
+        "name": "Blood Water",
+        "tier": 1
+    },
+    {
+        "id": 3480,
+        "name": "Platinum Bow",
+        "tier": 1
+    },
+    {
+        "id": 3483,
+        "name": "Platinum Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3484,
+        "name": "Platinum Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3486,
+        "name": "Tungsten Bow",
+        "tier": 1
+    },
+    {
+        "id": 3489,
+        "name": "Tungsten Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3490,
+        "name": "Tungsten Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3492,
+        "name": "Lead Bow",
+        "tier": 1
+    },
+    {
+        "id": 3495,
+        "name": "Lead Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3496,
+        "name": "Lead Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3498,
+        "name": "Tin Bow",
+        "tier": 1
+    },
+    {
+        "id": 3501,
+        "name": "Tin Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3502,
+        "name": "Tin Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3504,
+        "name": "Copper Bow",
+        "tier": 1
+    },
+    {
+        "id": 3507,
+        "name": "Copper Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3508,
+        "name": "Copper Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3510,
+        "name": "Silver Bow",
+        "tier": 1
+    },
+    {
+        "id": 3513,
+        "name": "Silver Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3514,
+        "name": "Silver Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3516,
+        "name": "Gold Bow",
+        "tier": 1
+    },
+    {
+        "id": 3519,
+        "name": "Gold Shortsword",
+        "tier": 1
+    },
+    {
+        "id": 3520,
+        "name": "Gold Broadsword",
+        "tier": 1
+    },
+    {
+        "id": 3531,
+        "name": "Stardust Dragon Staff",
+        "tier": 6
+    },
+    {
+        "id": 3540,
+        "name": "Phantasm",
+        "tier": 6
+    },
+    {
+        "id": 3541,
+        "name": "Last Prism",
+        "tier": 6
+    },
+    {
+        "id": 3542,
+        "name": "Nebula Blaze",
+        "tier": 6
+    },
+    {
+        "id": 3543,
+        "name": "Daybreak",
+        "tier": 6
+    },
+    {
+        "id": 3546,
+        "name": "Celebration",
+        "tier": 6
+    },
+    {
+        "id": 3764,
+        "name": "Blue Phasesaber",
+        "tier": 4
+    },
+    {
+        "id": 3772,
+        "name": "Mandible Blade",
+        "tier": 1
+    },
+    {
+        "id": 3779,
+        "name": "Spirit Flame",
+        "tier": 4
+    },
+    {
+        "id": 3787,
+        "name": "Sky Fracture",
+        "tier": 4
+    },
+    {
+        "id": 3788,
+        "name": "Onyx Blaster",
+        "tier": 4
+    },
+    {
+        "id": 3818,
+        "name": "Flameburst Rod",
+        "tier": 2
+    },
+    {
+        "id": 3819,
+        "name": "Flameburst Cane",
+        "tier": 5
+    },
+    {
+        "id": 3820,
+        "name": "Flameburst Staff",
+        "tier": 6
+    },
+    {
+        "id": 3821,
+        "name": "Ale Tosser",
+        "tier": 2
+    },
+    {
+        "id": 3823,
+        "name": "Brand of the Inferno",
+        "tier": 5
+    },
+    {
+        "id": 3824,
+        "name": "Ballista Rod",
+        "tier": 2
+    },
+    {
+        "id": 3825,
+        "name": "Ballista Cane",
+        "tier": 5
+    },
+    {
+        "id": 3826,
+        "name": "Ballista Staff",
+        "tier": 6
+    },
+    {
+        "id": 3827,
+        "name": "Flying Dragon",
+        "tier": 6
+    },
+    {
+        "id": 3829,
+        "name": "Lightning Aura Rod",
+        "tier": 2
+    },
+    {
+        "id": 3830,
+        "name": "Lightning Aura Cane",
+        "tier": 5
+    },
+    {
+        "id": 3831,
+        "name": "Lightning Aura Staff",
+        "tier": 6
+    },
+    {
+        "id": 3832,
+        "name": "Explosive Trap Rod",
+        "tier": 2
+    },
+    {
+        "id": 3833,
+        "name": "Explosive Trap Cane",
+        "tier": 5
+    },
+    {
+        "id": 3834,
+        "name": "Explosive Trap Staff",
+        "tier": 6
+    },
+    {
+        "id": 3835,
+        "name": "Sleepy Octopod",
+        "tier": 5
+    },
+    {
+        "id": 3836,
+        "name": "Ghastly Glaive",
+        "tier": 5
+    },
+    {
+        "id": 3852,
+        "name": "Tome of Infinite Wisdom",
+        "tier": 5
+    },
+    {
+        "id": 3854,
+        "name": "Phantom Phoenix",
+        "tier": 5
+    },
+    {
+        "id": 3858,
+        "name": "Sky Dragon's Fury",
+        "tier": 6
+    },
+    {
+        "id": 3859,
+        "name": "Aerial Bane",
+        "tier": 6
+    },
+    {
+        "id": 3870,
+        "name": "Betsy's Wrath",
+        "tier": 6
+    },
+    {
+        "id": 4061,
+        "name": "Storm Spear",
+        "tier": 1
+    },
+    {
+        "id": 4062,
+        "name": "Thunder Zapper",
+        "tier": 1
+    },
+    {
+        "id": 4269,
+        "name": "Sanguine Staff",
+        "tier": 4
+    },
+    {
+        "id": 4270,
+        "name": "Blood Thorn",
+        "tier": 4
+    },
+    {
+        "id": 4272,
+        "name": "Drippler Crippler",
+        "tier": 4
+    },
+    {
+        "id": 4273,
+        "name": "Vampire Frog Staff",
+        "tier": 1
+    },
+    {
+        "id": 4281,
+        "name": "Finch Staff",
+        "tier": 1
+    },
+    {
+        "id": 4347,
+        "name": "Gray Zapinator",
+        "tier": 2
+    },
+    {
+        "id": 4348,
+        "name": "Orange Zapinator",
+        "tier": 5
+    },
+    {
+        "id": 4381,
+        "name": "Blood Rain Bow",
+        "tier": 1
+    },
+    {
+        "id": 4463,
+        "name": "Gladius",
+        "tier": 1
+    },
+    {
+        "id": 4607,
+        "name": "Desert Tiger Staff",
+        "tier": 6
+    },
+    {
+        "id": 4672,
+        "name": "Leather Whip",
+        "tier": 1
+    },
+    {
+        "id": 4678,
+        "name": "Durendal",
+        "tier": 5
+    },
+    {
+        "id": 4679,
+        "name": "Morning Star",
+        "tier": 6
+    },
+    {
+        "id": 4680,
+        "name": "Dark Harvest",
+        "tier": 6
+    },
+    {
+        "id": 4703,
+        "name": "Quad-Barrel Shotgun",
+        "tier": 2
+    },
+    {
+        "id": 4715,
+        "name": "Stellar Tune",
+        "tier": 6
+    },
+    {
+        "id": 4758,
+        "name": "Blade Staff",
+        "tier": 4
+    },
+    {
+        "id": 4760,
+        "name": "Sergeant United Shield",
+        "tier": 4
+    },
+    {
+        "id": 4764,
+        "name": "Shroomerang",
+        "tier": 1
+    },
+    {
+        "id": 4788,
+        "name": "Jousting Lance",
+        "tier": 4
+    },
+    {
+        "id": 4789,
+        "name": "Shadow Jousting Lance",
+        "tier": 6
+    },
+    {
+        "id": 4790,
+        "name": "Hallowed Jousting Lance",
+        "tier": 5
+    },
+    {
+        "id": 4818,
+        "name": "Combat Wrench",
+        "tier": 3
+    },
+    {
+        "id": 4911,
+        "name": "Cool Whip",
+        "tier": 4
+    },
+    {
+        "id": 4912,
+        "name": "Firecracker",
+        "tier": 4
+    },
+    {
+        "id": 4913,
+        "name": "Snapthorn",
+        "tier": 1
+    },
+    {
+        "id": 4914,
+        "name": "Kaleidoscope",
+        "tier": 6
+    },
+    {
+        "id": 4923,
+        "name": "Starlight",
+        "tier": 6
+    },
+    {
+        "id": 4953,
+        "name": "Eventide",
+        "tier": 6
+    },
+    {
+        "id": 5005,
+        "name": "Terraprisma",
+        "tier": 6
+    },
+    {
+        "id": 5011,
+        "name": "Mace",
+        "tier": 1
+    },
+    {
+        "id": 5012,
+        "name": "Flaming Mace",
+        "tier": 1
+    },
+    {
+        "id": 5065,
+        "name": "Resonance Scepter",
+        "tier": 6
+    },
+    {
+        "id": 5069,
+        "name": "Flinx Staff",
+        "tier": 1
+    },
+    {
+        "id": 5074,
+        "name": "Spinal Tap",
+        "tier": 3
+    },
+    {
+        "id": 5094,
+        "name": "Tentacle Spike",
+        "tier": 1
+    },
+    {
+        "id": 5095,
+        "name": "Lucy the Axe",
+        "tier": 2
+    },
+    {
+        "id": 5096,
+        "name": "Ham Bat",
+        "tier": 4
+    },
+    {
+        "id": 5097,
+        "name": "Bat Bat",
+        "tier": 1
+    },
+    {
+        "id": 5114,
+        "name": "Abigail's Flower",
+        "tier": 1
+    },
+    {
+        "id": 5117,
+        "name": "Pew-matic Horn",
+        "tier": 2
+    },
+    {
+        "id": 5118,
+        "name": "Weather Pain",
+        "tier": 2
+    },
+    {
+        "id": 5119,
+        "name": "Houndius Shootius",
+        "tier": 2
+    },
+    {
+        "id": 5129,
+        "name": "Flymeal",
+        "tier": 1
+    },
+    {
+        "id": 5147,
+        "name": "Wand of Frosting",
+        "tier": 1
+    },
+    {
+        "id": 5282,
+        "name": "Ash Wood Bow",
+        "tier": 1
+    },
+    {
+        "id": 5284,
+        "name": "Ash Wood Sword",
+        "tier": 1
+    },
+    {
+        "id": 5294,
+        "name": "Hive-Five",
+        "tier": 2
+    },
+    {
+        "id": 5298,
+        "name": "Trimarang",
+        "tier": 1
+    },
+    {
+        "id": 5456,
+        "name": "Mushroom Staff",
+        "tier": 2
+    },
+    {
+        "id": 5460,
+        "name": "Barrel Launcher",
+        "tier": 4
+    },
+    {
+        "id": 5461,
+        "name": "Killing Deck",
+        "tier": 4
+    },
+    {
+        "id": 5462,
+        "name": "Flint",
+        "tier": 4
+    },
+    {
+        "id": 5463,
+        "name": "Barnacle Staff",
+        "tier": 4
+    },
+    {
+        "id": 5473,
+        "name": "Cobwhip",
+        "tier": 1
+    },
+    {
+        "id": 5474,
+        "name": "Soulscourge",
+        "tier": 1
+    },
+    {
+        "id": 5475,
+        "name": "Vasculash",
+        "tier": 1
+    },
+    {
+        "id": 5476,
+        "name": "Starcrash",
+        "tier": 2
+    },
+    {
+        "id": 5477,
+        "name": "Vulgar Display of Flower",
+        "tier": 6
+    },
+    {
+        "id": 5478,
+        "name": "Electric Eel",
+        "tier": 5
+    },
+    {
+        "id": 5479,
+        "name": "Constellation",
+        "tier": 6
+    },
+    {
+        "id": 5519,
+        "name": "Axearang",
+        "tier": 1
+    },
+    {
+        "id": 5663,
+        "name": "Cattiva",
+        "tier": 1
+    },
+    {
+        "id": 5664,
+        "name": "Foxparks",
+        "tier": 1
+    },
+    {
+        "id": 5687,
+        "name": "Slime Spear",
+        "tier": 2
+    },
+    {
+        "id": 5688,
+        "name": "Slime Whip",
+        "tier": 2
+    },
+    {
+        "id": 6148,
+        "name": "Trusty Cattiva",
+        "tier": 5
+    },
+    {
+        "id": 6149,
+        "name": "Trusty Foxparks",
+        "tier": 5
+    },
+    {
+        "id": 6152,
+        "name": "Daybloom Staff",
+        "tier": 1
+    },
+    {
+        "id": 6153,
+        "name": "Glacier Fang",
+        "tier": 1
+    },
+    {
+        "id": 6154,
+        "name": "Mystic Bloom",
+        "tier": 1
+    },
+    {
+        "id": 6155,
+        "name": "Lightning Strike",
+        "tier": 4
+    },
+    {
+        "id": 6161,
+        "name": "Clay Bud Staff",
+        "tier": 1
+    },
+    {
+        "id": 6164,
+        "name": "Ruinous Staff",
+        "tier": 4
+    },
+    {
+        "id": 6173,
+        "name": "Arc Surge",
+        "tier": 6
+    }
+]
