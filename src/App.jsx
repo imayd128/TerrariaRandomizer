@@ -221,7 +221,7 @@ function App() {
       <header className="hero">
         <div className="hero-label">
           <span className="hero-dot" />
-          TERRARIA 1.4.4 RANDOMIZER
+          TERRARIA RANDOMIZER
         </div>
 
         <h1>Random Loadout</h1>
@@ -231,7 +231,7 @@ function App() {
       <section className="control-panel">
         <div className="section-heading">
           <h2>Generation Controls</h2>
-          <span className="version-tag">VERSION 1.4.4</span>
+          <span className="version-tag">VERSION 1.4.6.2</span>
         </div>
 
         <div className="generation-controls">
